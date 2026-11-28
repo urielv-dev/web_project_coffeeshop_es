@@ -56,7 +56,51 @@
       </div>
     </header>
     <main class="content">
-      <section class="reservation" id="reservation"></section>
+      <section class="reservation" id="reservation">
+        <h2 class="reservation__title">Reservar una mesa</h2>
+        <form class="form__reservation-form">
+          <fieldset class="form__fieldset">
+            <label class="form__label" for="name">Nombre</label>
+            <input
+              class="form__input"
+              id="name"
+              name="name"
+              type="text"
+              placeholder="Nombre"
+              required
+            />
+            <label class="form__label" for="guests">Número de comensales</label>
+            <input
+              class="form__input"
+              id="guest"
+              name="guests"
+              type="number"
+              placeholder="1-8"
+              required
+            />
+            <label class="form__label" for="date__time-local"
+              >Fecha y hora</label
+            >
+            <input
+              class="form__input"
+              id="date__time-local"
+              name="datetime"
+              type="date"
+              required
+            />
+            <label class="for__label" for="email">Tu correo electrónico</label>
+            <input
+              class="form__input"
+              id="email"
+              name="email"
+              type="email"
+              placeholder="email@email.com"
+              required
+            />
+          </fieldset>
+          <button class="form__button"></button>
+        </form>
+      </section>
     </main>
     <footer class="footer" id="contacts"></footer>
   </body>
