@@ -58,9 +58,9 @@
     <main class="content">
       <section class="reservation" id="reservation">
         <h2 class="reservation__title">Reservar una mesa</h2>
-        <form class="form__reservation-form">
+        <form class="form reservation__form">
           <fieldset class="form__fieldset">
-            <label class="form__label" for="name">Nombre</label>
+            <label class="form__label" for="name">Nombre *</label>
             <input
               class="form__input"
               id="name"
@@ -69,26 +69,30 @@
               placeholder="Nombre"
               required
             />
-            <label class="form__label" for="guests">Número de comensales</label>
+            <label class="form__label" for="guests"
+              >Número de comensales *</label
+            >
             <input
               class="form__input"
-              id="guest"
+              id="guests"
               name="guests"
               type="number"
               placeholder="1-8"
               required
             />
             <label class="form__label" for="date__time-local"
-              >Fecha y hora</label
+              >Fecha y hora *</label
             >
             <input
               class="form__input"
               id="date__time-local"
               name="datetime"
-              type="date"
+              type="datetime-local"
               required
             />
-            <label class="for__label" for="email">Tu correo electrónico</label>
+            <label class="form__label" for="email"
+              >Tu correo electrónico *</label
+            >
             <input
               class="form__input"
               id="email"
@@ -98,7 +102,17 @@
               required
             />
           </fieldset>
-          <button class="form__button"></button>
+          <button class="form__button" type="submit">Reservar una mesa</button>
+          <label class="form__label form__label--checkbox" for="terms">
+            <input
+              class="form__checkbox"
+              id="terms"
+              name="terms"
+              type="checkbox"
+              required
+            />
+            Acepto los términos de uso
+          </label>
         </form>
       </section>
     </main>
