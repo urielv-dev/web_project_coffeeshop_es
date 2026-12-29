@@ -18,4 +18,4 @@ Página web de la cafetería **Triple Espresso**, diseñada como zona de estudio
 
 ## Tecnologías y técnicas utilizadas
 
-- **URL:** Enlaces en el encabezado que desplazan hacia las secciones de reservas y contacto.
+- **URL:** https://urielv-dev.github.io/web_project_coffeeshop_es/
