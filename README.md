@@ -15,3 +15,7 @@ Página web de la cafetería **Triple Espresso**, diseñada como zona de estudio
 - **CSS3:** Diseño con Flexbox, posicionamiento relativo y absoluto, manejo de capas (`z-index`), estados interactivos (`:hover`) con transiciones suaves y personalización de controles de formulario (`:checked`, `::placeholder`).
 - **Metodología BEM:** Organización modular de clases y modificadores para mantener orden y escalabilidad en los estilos.
 - **Tipografía y normalización:** Integración de Google Fonts (`Inter` y `Noto Serif`) y reinicio base con `normalize.css`.
+
+## Tecnologías y técnicas utilizadas
+
+- **URL:** Enlaces en el encabezado que desplazan hacia las secciones de reservas y contacto.
